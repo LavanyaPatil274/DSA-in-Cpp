@@ -69,6 +69,8 @@ void explainVector() {
 
     // Insert Function
 
+    // ***Insert in a vector is COSTLIER (in terms of complexity)
+
     vector<int> v5(2, 100); // {100, 100}
     v5.insert(v5.begin(), 300); // {300, 100, 100}
     v5.insert(v5.begin() + 1, 2, 10); // {300, 10, 10, 100, 100}
