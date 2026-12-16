@@ -51,11 +51,14 @@ void explainMap() {
 }
 
 void explainMultimap() {
+    // works in logarithmic time -- O(log n)
     // everything same as map, only it can store multiple keys
     // only mpp[key] cannot be used here
 }
 
 void explainUnorderedMap() {
+    // works in constant time -- O(1)
+    // worst case -- O(n) , happens once in a blue moon
     // same as set and unordered_set difference.
 }
 
