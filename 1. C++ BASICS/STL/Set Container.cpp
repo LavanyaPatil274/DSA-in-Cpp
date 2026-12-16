@@ -75,3 +75,12 @@ void explainMultiset() {
 
     //rest all functions same as set
 }
+
+void explainUSet() {
+    unordered set<int> st;
+    // lower_bound and upper_bound functions does not work
+    // rest all functions are same as set
+    // it does not store in any particular order
+    // it has a better complexity than set in most cases -- O(1)
+    // except some when collision happens -- O(N)
+}
