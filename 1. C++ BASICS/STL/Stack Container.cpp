@@ -28,3 +28,7 @@ void explainStack() {
     st1.swap(st2); // swaps the contents of st1 and st2. If st1 is empty and st2 has elements, then after swap, st1 will have elements and st2 will be empty.
 
 }
+
+int main(){
+    return 0;
+}

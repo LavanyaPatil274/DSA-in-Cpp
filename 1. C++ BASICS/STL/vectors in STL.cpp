@@ -93,3 +93,7 @@ void explainVector() {
     cout << v.empty(); //returns true if the vector is empty, else returns false
 
 }
+
+int main(){
+    return 0;
+}

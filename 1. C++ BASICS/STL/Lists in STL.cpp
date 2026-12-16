@@ -19,3 +19,7 @@ void explainList() {
 
     ls.emplace_front(); // {2,4}
 }
+
+int main(){
+    return 0;
+}

@@ -28,3 +28,7 @@ void explainExtra() {
     sort(a, a+n, comp);
     // {4,1}, {2,1}, {1,2}
 }
+
+int main(){
+    return 0;
+}

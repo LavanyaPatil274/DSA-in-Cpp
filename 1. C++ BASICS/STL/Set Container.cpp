@@ -84,3 +84,7 @@ void explainUSet() {
     // it has a better complexity than set in most cases -- O(1)
     // except some when collision happens -- O(N)
 }
+
+int main(){
+    return 0;
+}

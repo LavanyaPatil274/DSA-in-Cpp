@@ -41,3 +41,7 @@ void explainPQ() {
     cout << pq.top(); // prints 5
 
 }
+
+int main(){
+    return 0;
+}

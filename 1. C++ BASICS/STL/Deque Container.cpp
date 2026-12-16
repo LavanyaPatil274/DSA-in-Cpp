@@ -26,3 +26,7 @@ void explainDeque() {
     //rest functions are same as the vector
     // begin, end, rbegin, rend, clear, insert, size , swap
 }
+
+int main(){
+    return 0;
+}

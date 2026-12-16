@@ -28,3 +28,7 @@ void explainQueue() {
     // size swap empty same as stack
 
 }
+
+int main(){
+    return 0;
+}
