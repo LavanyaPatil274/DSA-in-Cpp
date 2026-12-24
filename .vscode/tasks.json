@@ -8,7 +8,7 @@
             "command": "zsh",
             "args": [
                 "-c",
-                "/usr/bin/clang++ -std=c++17 -o \"${fileDirname}/${fileBasenameNoExtension}\" \"${file}\" && \"${fileDirname}/${fileBasenameNoExtension}\" < \"${fileDirname}/../input.txt\" > \"${fileDirname}/../output.txt\""
+                "/usr/bin/clang++ -std=c++17 -o \"${fileDirname}/${fileBasenameNoExtension}\" \"${file}\" && \"${fileDirname}/${fileBasenameNoExtension}\" < \"${fileDirname}/input.txt\" > \"${fileDirname}/output.txt\""
             ],
             "group": {
                 "kind": "build",
