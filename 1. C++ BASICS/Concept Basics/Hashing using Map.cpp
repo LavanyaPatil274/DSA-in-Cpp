@@ -3,7 +3,7 @@
 // Time Complexity : O(log N) for all best, average and worst case : STORING + FETCHING
 // For Unordered Map : for both STORING + FETCHING
 // Average and Best Case : O(1)
-// Worst Case : O(N) where N-number of elements in map
+// Worst Case : O(N) where N-number of elements in map, extremely Rare, happens in COLLISION (Division Method, Linear Chaining)
 
 #include<iostream>
 #include<vector>
@@ -74,3 +74,8 @@ int main() {
 // 2
 // 0
 // 1
+
+// Hashing Methods:
+// 1. Division Method : arr[i]%10, linear chaining
+// 2. Folding Method
+// 3. Mid Square Method
