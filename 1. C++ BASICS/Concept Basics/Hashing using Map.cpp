@@ -1,3 +1,9 @@
+// The number Hashing is limited only upto 10^8 
+// Hence, after 10^8 i.e. from 10^9, 10^10, 10^11 onwards we use MAP
+// Time Complexity : O(log N) for all best, average and worst case : STORING + FETCHING
+// For Unordered Map : for both STORING + FETCHING
+// Average and Best Case : O(1)
+// Worst Case : O(N) where N-number of elements in map
 
 #include<iostream>
 #include<vector>
@@ -9,7 +15,7 @@ int main() {
     cin >> n;
 
     vector<int> arr(n);
-    map<int, int> mpp;
+    map<int, int> mpp;  //for unordered map: // unordered_map<int, int> mpp;
 
     for(int i = 0; i < n; i++) {
         cin >> arr[i];
@@ -52,6 +58,17 @@ int main() {
 // 2->2
 // 3->2
 // 12->1
+// 2
+// 2
+// 2
+// 0
+// 1
+
+//output for unordered map:
+// 3->2
+// 12->1
+// 2->2
+// 1->2
 // 2
 // 2
 // 2
