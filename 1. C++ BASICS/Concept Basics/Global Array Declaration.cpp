@@ -1,7 +1,11 @@
 #include<iostream>
 #include<vector>
 using namespace std;
-int hashh[10000000]; //Globally declared array //No need to initialize it as 0, as global declarations are always initialized from zero
+int hashh[10000000]; //Globally declared array 
+//No need to initialize it as 0, as global declarations are always initialized from zero
+//We have used 'hashh' as hash is already used 
+//array size till int arr[10^6] : declared inside main; for bool arr[10^7]
+//array size till int arr[10^7] : Global declaration; for bool arr[10^8]
 
 int main() {
     int n;
