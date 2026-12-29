@@ -91,3 +91,44 @@ int main() {
 // Space Complexity: O(1) because only a few variables are used.
 
 //Optimal Approach
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    /*
+    Checks whether the given integer is a palindrome without converting it to a string.
+    */
+    bool isPalindrome(int n) {
+        // Negative numbers and numbers ending in 0 cannot be palindromes,
+        // except the number 0 itself.
+        if (n < 0 || (n % 10 == 0 && n != 0)) {
+            return false;
+        }
+
+        // This stores the reversed second half of the number.
+        int reversedHalf = 0;
+
+        while (n > reversedHalf) {
+            // Add the current last digit into the reversed half.
+            reversedHalf = reversedHalf * 10 + n % 10;
+
+            // Remove the current last digit from remaining first half.
+            n /= 10;
+        }
+
+        // For even digits, both halves must match.
+        // For odd digits, the middle digit is removed from reversedHalf.
+        return n == reversedHalf || n == reversedHalf / 10;
+    }
+};
+
+// Driver code starts
+int main() {
+    int n = 121;
+    Solution obj;
+    cout << (obj.isPalindrome(n) ? "true" : "false") << "\n";
+    return 0;
+}
+// Time Complexity: O(log10 n) because the number of digits processed depends on the number of digits in the number.
+// Space Complexity: O(1) because only a few variables are used.
