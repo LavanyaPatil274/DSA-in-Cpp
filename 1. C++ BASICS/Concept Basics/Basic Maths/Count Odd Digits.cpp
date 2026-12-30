@@ -46,3 +46,6 @@ int main() {
 
     return 0;
 }
+
+// Time Complexity: O(log10 N), because one digit is processed in each iteration.
+// Space Complexity: O(1), because constant space is used.
